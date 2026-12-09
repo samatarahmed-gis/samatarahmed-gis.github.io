@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Samatar Ahmed · GIS Portfolio</title>
+<meta name="description" content="GIS portfolio of Samatar Ahmed: ArcGIS Pro spatial analysis, suitability modelling, network analysis and cartography. Entry-level GIS technician / analyst, Metro Vancouver and GTA.">
+<!-- TODO(portfolio-url): PORTFOLIO_URL comes from /workspace/gis-portfolio-src/portfolio_url.txt; run set_portfolio_url.py once the GitHub username is known -->
+<link rel="canonical" href="https://samatarahmed-gis.github.io/">
+<meta property="og:url" content="https://samatarahmed-gis.github.io/">
+<meta property="og:title" content="Samatar Ahmed · GIS Portfolio">
+<meta property="og:description" content="Environmental Science graduate (SFU) moving into GIS: spatial analysis, suitability modelling and clean, well-documented data in ArcGIS Pro.">
+<meta property="og:image" content="https://samatarahmed-gis.github.io/images/suitability-thumb.jpg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#top">SA<span>·GIS</span></a>
+  <nav><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact" class="cta">Contact</a></nav>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-text">
+    <p class="kicker">GIS Portfolio · Entry-level GIS Technician / Analyst</p>
+    <h1>Samatar Ahmed</h1>
+    <p class="pitch">Environmental Science graduate (SFU) moving into GIS: spatial analysis, suitability modelling and clean, well-documented data in ArcGIS Pro.</p>
+    <p class="loc">Coquitlam, BC · open to roles in Metro Vancouver and the Greater Toronto Area</p>
+    <div class="actions">
+      <a class="btn primary" href="#projects">View projects</a>
+      <a class="btn" href="Samatar_Ahmed_GIS_Portfolio.pdf">Download PDF portfolio</a>
+      <a class="btn" href="#contact">Get in touch</a>
+    </div>
+  </div>
+  <div class="hero-img">
+    <img src="images/hero-coffee.jpg" alt="Detail of network service area map, Sacramento">
+    <img src="images/hero-navarro.jpg" alt="Detail of soil drainage map, Navarro River watershed">
+  </div>
+</section>
+
+<section id="about" class="section about">
+  <div class="wrap two">
+    <div>
+      <h2>About</h2>
+      <p>I am an Environmental Science graduate (BSc, Simon Fraser University, 2025) building a career in GIS. In 2025 I completed the <strong>UC Davis Geographic Information Systems Specialisation</strong> on Coursera. Through it I worked in ArcGIS Pro on real public datasets: wildfire perimeters, digital elevation models, road networks, zoning parcels and census tracts.</p>
+      <p>My lab background is the part I bring to GIS data quality. As a laboratory assistant I ran LC-MS/MS, GC-MS, ICP-OES and AAS analyses under <strong>ISO/IEC 17025 QA/QC</strong>, kept traceable data records and carried out validation checks. As an SFU research assistant I managed and checked eelgrass and sediment blue-carbon data in Excel. I approach spatial data the same way: I check keys before joining, confirm projections and units, and document every geoprocessing step.</p>
+    </div>
+    <aside class="facts">
+      <div><span class="big">8</span><span>ArcGIS Pro projects featured</span></div>
+      <div><span class="big">25+</span><span>geoprocessing tools used across projects</span></div>
+      <div><span class="big">3</span><span>extensions and workflows: Spatial Analyst, Network Analyst, geodatabases</span></div>
+      <div><span class="big">ISO 17025</span><span>lab QA/QC experience</span></div>
+    </aside>
+  </div>
+</section>
+
+<section id="projects" class="section">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <p class="lead">All projects are coursework from the UC Davis GIS Specialisation (Coursera, 2025), completed in ArcGIS Pro with course-supplied public data. Each case study lists the tools I actually ran, taken from the projects' geoprocessing history.</p>
+    <div class="jump"><a href="#wildfire">Wildfire Impact in California by County</a><a href="#valmeyer">Valmeyer, Illinois</a><a href="#suitability">Marbled Murrelet Habitat Suitability Model</a><a href="#coffee">Coffee Shop Site Selection</a><a href="#buildout">Residential Buildout Analysis, Yolo County</a><a href="#health">Social Determinants of Health</a><a href="#evacuation">Evacuation Planning</a><a href="#navarro">Soil Drainage in the Navarro River Watershed</a></div>
+    
+<article class="project" id="wildfire">
+  <button class="thumb" data-full="images/wildfire.jpg" data-caption="Wildfire Impact in California by County: Original ArcGIS Pro layout exported by Samatar (July 2025)." aria-label="Enlarge map: Wildfire Impact in California by County">
+    <img src="images/wildfire-thumb.jpg" alt="Map: Wildfire Impact in California by County" loading="lazy" width="800">
+    <span class="zoom">Click to enlarge</span>
+  </button>
+  <div class="body">
+    <p class="eyebrow">01 · UC Davis GIS Specialisation · Course 1 · Final project</p>
+    <h3>Wildfire Impact in California by County</h3>
+    <div class="tags"><span class="tag">Overlay analysis</span><span class="tag">Choropleth mapping</span><span class="tag">Cartography</span></div>
+    <dl>
+      <dt>Problem</dt><dd>Which California counties have had the largest share of their land burned by wildfire?</dd>
+      <dt>Data</dt><dd>California county boundaries (California State Board of Equalization) and wildfire perimeter polygons supplied with the course.</dd>
+      <dt>Methods</dt><dd><ul><li>Overlaid wildfire perimeters on county boundaries to derive a percent-burned attribute (<code>Pct_Burned</code>) for every county.</li><li>Classified counties into five graduated-colour classes and drew fire perimeters on top.</li><li>Designed a print layout with title, legend, north arrow, scale bar, locator inset and data credits.</li></ul></dd>
+      <dt>Outcome</dt><dd>A finished county-level map in which the share of land burned ranges from 0–5% to a top class of 34–64%, with the heaviest impacts in the northern half of the state.</dd>
+    </dl>
+    <div class="chips"><span class="chip">Spatial overlay</span><span class="chip">Attribute calculation</span><span class="chip">Graduated colours</span><span class="chip">Page layout</span></div>
+    <p class="note">Original ArcGIS Pro layout exported by Samatar (July 2025).</p>
+  </div>
+</article>
+<article class="project" id="valmeyer">
+  <button class="thumb" data-full="images/valmeyer.jpg" data-caption="Valmeyer, Illinois: Original vs Relocated Town Site: Exported from Samatar's own ArcGIS Pro project." aria-label="Enlarge map: Valmeyer, Illinois: Original vs Relocated Town Site">
+    <img src="images/valmeyer-thumb.jpg" alt="Map: Valmeyer, Illinois: Original vs Relocated Town Site" loading="lazy" width="800">
+    <span class="zoom">Click to enlarge</span>
+  </button>
+  <div class="body">
+    <p class="eyebrow">02 · UC Davis GIS Specialisation · Course 2 · Final project</p>
+    <h3>Valmeyer, Illinois: Original vs Relocated Town Site</h3>
+    <div class="tags"><span class="tag">Raster analysis</span><span class="tag">Zonal statistics</span><span class="tag">Terrain</span></div>
+    <dl>
+      <dt>Problem</dt><dd>Valmeyer moved its town from the Mississippi floodplain to the bluffs above. How different is the terrain of the new town compared with the original site?</dd>
+      <dt>Data</dt><dd>Parcels for the original and relocated town, roads and a 10 m digital elevation model (course data, NAD83 / Conus Albers).</dd>
+      <dt>Methods</dt><dd><ul><li>Derived a slope raster in degrees from the 10 m DEM (<b>Slope</b>).</li><li>Calculated minimum, maximum and mean elevation and slope for each of the 480 new-town parcels (<b>Zonal Statistics as Table</b>) and attached the results (<b>Join Field</b>).</li><li>Built a distance-from-old-town surface (<b>Euclidean Distance</b>, 10 m cells, 5 km maximum) and summarised it per parcel.</li><li>Cleaned up the road layer for mapping (<b>Export Features</b>).</li></ul></dd>
+      <dt>Outcome</dt><dd>New-town parcels have a mean elevation of about 226 m, roughly 100 m above the original town parcels (about 122 m), and are steeper on average (6.7° vs 1.1° mean slope). They sit about 2.6 km from the old town on average.</dd>
+    </dl>
+    <div class="chips"><span class="chip">Spatial Analyst</span><span class="chip">Raster-to-vector summaries</span><span class="chip">Table joins</span><span class="chip">Terrain analysis</span></div>
+    <p class="note">Exported from Samatar's own ArcGIS Pro project.</p>
+  </div>
+</article>
+<article class="project" id="suitability">
+  <button class="thumb" data-full="images/suitability.jpg" data-caption="Marbled Murrelet Habitat Suitability Model: Map redrawn from Samatar's output rasters (his ArcGIS Pro project is the source of the data)." aria-label="Enlarge map: Marbled Murrelet Habitat Suitability Model">
+    <img src="images/suitability-thumb.jpg" alt="Map: Marbled Murrelet Habitat Suitability Model" loading="lazy" width="800">
+    <span class="zoom">Click to enlarge</span>
+  </button>
+  <div class="body">
+    <p class="eyebrow">03 · UC Davis GIS Specialisation · Course 2 · Spatial Analyst assignment</p>
+    <h3>Marbled Murrelet Habitat Suitability Model</h3>
+    <div class="tags"><span class="tag">Suitability modelling</span><span class="tag">Raster algebra</span><span class="tag">Conservation</span></div>
+    <dl>
+      <dt>Problem</dt><dd>Where in the Navarro River watershed could the marbled murrelet, a threatened seabird that nests in coastal old-growth forest, find suitable nesting habitat?</dd>
+      <dt>Data</dt><dd>10 m DEM, an old-growth forest raster and a distance-to-coast raster for the Navarro watershed (course data, NAD27 / UTM 10N).</dd>
+      <dt>Methods</dt><dd><ul><li>Generated terrain surfaces from the DEM (<b>Slope</b>, <b>Aspect</b>, <b>Hillshade</b>, <b>Contour</b> at 100 m).</li><li>Turned each habitat criterion into a true/false layer with <b>Raster Calculator</b>: slope above 20°, aspect between 225° and 315°, elevation between 50 and 250 m, coastal distance of 35 or less, and old growth present.</li><li>Combined the criteria with a Boolean AND overlay into a final suitability raster.</li></ul></dd>
+      <dt>Outcome</dt><dd>13,924 cells (about 1.4 km²) meet every criterion. They form small scattered patches, mostly in the western, coastal part of the watershed.</dd>
+    </dl>
+    <div class="chips"><span class="chip">Multi-criteria analysis</span><span class="chip">Raster Calculator</span><span class="chip">DEM derivatives</span><span class="chip">Environmental modelling</span></div>
+    <p class="note">Map redrawn from Samatar's output rasters (his ArcGIS Pro project is the source of the data).</p>
+  </div>
+</article>
+<article class="project" id="coffee">
+  <button class="thumb" data-full="images/coffee-network.jpg" data-caption="Coffee Shop Site Selection: Network Service Areas: Exported from Samatar's own ArcGIS Pro project." aria-label="Enlarge map: Coffee Shop Site Selection: Network Service Areas">
+    <img src="images/coffee-network-thumb.jpg" alt="Map: Coffee Shop Site Selection: Network Service Areas" loading="lazy" width="800">
+    <span class="zoom">Click to enlarge</span>
+  </button>
+  <div class="body">
+    <p class="eyebrow">04 · UC Davis GIS Specialisation · Course 3 · Assignments 1–3</p>
+    <h3>Coffee Shop Site Selection: Network Service Areas</h3>
+    <div class="tags"><span class="tag">Network Analyst</span><span class="tag">Site selection</span><span class="tag">Demographics</span></div>
+    <dl>
+      <dt>Problem</dt><dd>Which of three candidate sites in Sacramento (Downtown, Stockton Blvd and Old Placerville Rd) is best placed for a new coffee shop?</dd>
+      <dt>Data</dt><dd>Candidate building footprints, a Sacramento road network dataset, census block-group population, workplace areas and food-service permit locations (course data).</dd>
+      <dt>Methods</dt><dd><ul><li>Buffered each candidate by half a mile and intersected the buffers with workplace areas (<b>Buffer</b>, <b>Intersect</b>, <b>Frequency</b>).</li><li>Created 5-mile (26,400 ft) service areas along the road network (<b>Make Service Area Analysis Layer</b>, <b>Add Locations</b>, <b>Solve</b>).</li><li>Intersected the service areas with block-group population and summarised the totals (<b>Intersect</b>, <b>Frequency</b>).</li><li>Mapped competition as a food-permit surface (<b>Kernel Density</b>) and sampled it at each site (<b>Extract Values to Points</b>).</li></ul></dd>
+      <dt>Outcome</dt><dd>The block groups reached within 5 network miles total about 388,000 people for Stockton Blvd, 369,000 for Downtown and 129,000 for Old Placerville Rd. Downtown has by far the highest density of food-service competitors (kernel value 147.5, against 26.4 and 11.2).</dd>
+    </dl>
+    <div class="chips"><span class="chip">Network analysis</span><span class="chip">Buffer and overlay</span><span class="chip">Kernel density</span><span class="chip">Business siting</span></div>
+    <p class="note">Exported from Samatar's own ArcGIS Pro project.</p>
+  </div>
+</article>
+<article class="project" id="buildout">
+  <button class="thumb" data-full="images/buildout.jpg" data-caption="Residential Buildout Analysis, Yolo County: Exported from Samatar's own ArcGIS Pro project." aria-label="Enlarge map: Residential Buildout Analysis, Yolo County">
+    <img src="images/buildout-thumb.jpg" alt="Map: Residential Buildout Analysis, Yolo County" loading="lazy" width="800">
+    <span class="zoom">Click to enlarge</span>
+  </button>
+  <div class="body">
+    <p class="eyebrow">05 · UC Davis GIS Specialisation · Course 4 · Assignment 1</p>
+    <h3>Residential Buildout Analysis, Yolo County</h3>
+    <div class="tags"><span class="tag">Planning analysis</span><span class="tag">Zoning</span><span class="tag">Geoprocessing</span></div>
+    <dl>
+      <dt>Problem</dt><dd>How many more homes could unincorporated Yolo County hold if every residential parcel were built out to its zoned density?</dd>
+      <dt>Data</dt><dd>Yolo County tax parcels with zoning, and address points (Yolo County open data, supplied with the course).</dd>
+      <dt>Methods</dt><dd><ul><li>Selected residential zones (R-H, R-L, R-M, RR-2, RR-5) and exported them (<b>Select Layer By Attribute</b>, <b>Export Features</b>).</li><li>Calculated parcel area in acres (<b>Calculate Geometry Attributes</b>) and maximum units as zoned density × area (<b>Calculate Field</b>).</li><li>Counted existing dwellings as address points per parcel (<b>Summarize Within</b>) and calculated the remaining capacity.</li><li>Rolled the results up by zone (<b>Summary Statistics</b>).</li></ul></dd>
+      <dt>Outcome</dt><dd>Across 3,397 residential parcels there are 4,320 existing address points and capacity for about 1,728 more units, for a total buildout of about 6,048. Medium-density (R-M) zoning holds the most remaining capacity (1,119 units), and Esparto has the largest share by community.</dd>
+    </dl>
+    <div class="chips"><span class="chip">Attribute queries</span><span class="chip">Field calculations</span><span class="chip">Spatial summaries</span><span class="chip">Planning support</span></div>
+    <p class="note">Exported from Samatar's own ArcGIS Pro project.</p>
+  </div>
+</article>
+<article class="project" id="health">
+  <button class="thumb" data-full="images/health-equity.jpg" data-caption="Social Determinants of Health: Poverty and Healthcare Access: Exported from Samatar's own ArcGIS Pro project." aria-label="Enlarge map: Social Determinants of Health: Poverty and Healthcare Access">
+    <img src="images/health-equity-thumb.jpg" alt="Map: Social Determinants of Health: Poverty and Healthcare Access" loading="lazy" width="800">
+    <span class="zoom">Click to enlarge</span>
+  </button>
+  <div class="body">
+    <p class="eyebrow">06 · UC Davis GIS Specialisation · Course 4 · Assignment 2</p>
+    <h3>Social Determinants of Health: Poverty and Healthcare Access</h3>
+    <div class="tags"><span class="tag">Health equity</span><span class="tag">Census data</span><span class="tag">Spatial summaries</span></div>
+    <dl>
+      <dt>Problem</dt><dd>Are healthcare facilities and schools evenly distributed across California census tracts with different poverty levels?</dd>
+      <dt>Data</dt><dd>9,129 California census tracts with poverty estimates, clinic and hospital locations with bed counts, and school locations (course data).</dd>
+      <dt>Methods</dt><dd><ul><li>Counted facilities and hospital beds per tract (<b>Summarize Within</b>), then schools per tract.</li><li>Grouped tracts into poverty bands with a Python function (<b>Calculate Field</b>).</li><li>Summarised facilities, beds and schools by poverty band (<b>Summary Statistics</b>).</li></ul></dd>
+      <dt>Outcome</dt><dd>A tract-level equity table and map. For example, the 1,723 tracts with 20–50% poverty contain 468 healthcare facilities, while the 7 tracts with 80–100% poverty contain none.</dd>
+    </dl>
+    <div class="chips"><span class="chip">Census tract analysis</span><span class="chip">Python field expressions</span><span class="chip">Summary statistics</span><span class="chip">Equity mapping</span></div>
+    <p class="note">Exported from Samatar's own ArcGIS Pro project.</p>
+  </div>
+</article>
+<article class="project" id="evacuation">
+  <button class="thumb" data-full="images/evacuation.jpg" data-caption="Evacuation Planning: Vulnerable Populations by Tract: Original ArcGIS Pro layout exported by Samatar (August 2025)." aria-label="Enlarge map: Evacuation Planning: Vulnerable Populations by Tract">
+    <img src="images/evacuation-thumb.jpg" alt="Map: Evacuation Planning: Vulnerable Populations by Tract" loading="lazy" width="800">
+    <span class="zoom">Click to enlarge</span>
+  </button>
+  <div class="body">
+    <p class="eyebrow">07 · UC Davis GIS Specialisation · Course 4 · Assignment 3</p>
+    <h3>Evacuation Planning: Vulnerable Populations by Tract</h3>
+    <div class="tags"><span class="tag">Emergency management</span><span class="tag">Bivariate mapping</span><span class="tag">Census joins</span></div>
+    <dl>
+      <dt>Problem</dt><dd>Which California census tracts combine many households without a vehicle with large group-quarters populations, and so may need extra help in an evacuation?</dd>
+      <dt>Data</dt><dd>Census tracts joined to 2020 census / ACS tables for households without a vehicle, group-quarters population, total population and total households (course-prepared project).</dd>
+      <dt>Methods</dt><dd><ul><li>Worked with census tables joined to tract boundaries on GEOID.</li><li>Normalised each variable (no-vehicle households ÷ total households, group-quarters population ÷ total population).</li><li>Designed a 3 × 3 bivariate choropleth so tracts high on both measures stand out, and exported a print layout.</li></ul></dd>
+      <dt>Outcome</dt><dd>A statewide bivariate map that picks out the tracts that are high on both vulnerability measures, ready to support evacuation planning.</dd>
+    </dl>
+    <div class="chips"><span class="chip">Normalisation</span><span class="chip">Bivariate symbology</span><span class="chip">Census data</span><span class="chip">Layout design</span></div>
+    <p class="note">Original ArcGIS Pro layout exported by Samatar (August 2025).</p>
+  </div>
+</article>
+<article class="project" id="navarro">
+  <button class="thumb" data-full="images/navarro.jpg" data-caption="Soil Drainage in the Navarro River Watershed: Original ArcGIS Pro layout exported by Samatar (June 2025)." aria-label="Enlarge map: Soil Drainage in the Navarro River Watershed">
+    <img src="images/navarro-thumb.jpg" alt="Map: Soil Drainage in the Navarro River Watershed" loading="lazy" width="800">
+    <span class="zoom">Click to enlarge</span>
+  </button>
+  <div class="body">
+    <p class="eyebrow">08 · UC Davis GIS Specialisation · Course 1 · Assignments 2–3</p>
+    <h3>Soil Drainage in the Navarro River Watershed</h3>
+    <div class="tags"><span class="tag">Hydrology</span><span class="tag">Soils</span><span class="tag">Cartography</span></div>
+    <dl>
+      <dt>Problem</dt><dd>What are the soil drainage conditions along the major streams of the Navarro River watershed?</dd>
+      <dt>Data</dt><dd>NHDPlus Version 2 stream flowlines and cumulative drainage areas, and SSURGO soils with the muaggat attribute table.</dd>
+      <dt>Methods</dt><dd><ul><li>Clipped streams to the watershed (<b>Select Layer By Location</b>, <b>Export Features</b>).</li><li>Joined cumulative drainage area and flagged streams draining more than 50 km² (<b>Add Join</b>, <b>Select Layer By Attribute</b>, <b>Calculate Field</b>).</li><li>Built 100 m stream buffers and attached soil drainage classes (<b>Buffer</b>, <b>Add Join</b>, <b>Spatial Join</b>).</li><li>Produced landscape and portrait layouts with an inset, scale bar and sources.</li></ul></dd>
+      <dt>Outcome</dt><dd>Finished watershed soil drainage maps. Most of the basin is classed as well drained, with moderately well drained soils along the central valley and somewhat excessively drained soils on the eastern edge.</dd>
+    </dl>
+    <div class="chips"><span class="chip">Hydrography</span><span class="chip">Table and spatial joins</span><span class="chip">Buffers</span><span class="chip">Map layouts</span></div>
+    <p class="note">Original ArcGIS Pro layout exported by Samatar (June 2025).</p>
+  </div>
+</article>
+    <h3 class="sub">Also completed</h3>
+    <div class="extras"><div class="extra"><button class="thumb small" data-full="images/air-quality.jpg" data-caption="Air Quality Monitoring Geodatabase" aria-label="Enlarge map: Air Quality Monitoring Geodatabase"><img src="images/air-quality-thumb.jpg" alt="Map: Air Quality Monitoring Geodatabase" loading="lazy"><span class="zoom">Click to enlarge</span></button><div><h4>Air Quality Monitoring Geodatabase</h4><p>Converted a CSV of 261 California monitoring stations to points (<b>XY Table To Point</b>), loaded them into a file geodatabase and linked them to pollutant readings (NOx, PM2.5, ozone) with a <b>relationship class</b>. This is basic geodatabase design and data validation.</p></div></div><div class="extra"><div><h4>3D Visualisation (Course 4 · Assignment 4)</h4><p>Explored a course-prepared ArcGIS Pro 3D project of City of Davis tax parcels symbolised by land, structure and total assessed value.</p></div></div></div>
+  </div>
+</section>
+
+<section id="skills" class="section alt">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <div class="skills"><div class="skillgroup"><h4>GIS software</h4><ul><li>ArcGIS Pro (maps, layouts, projects)</li><li>Spatial Analyst extension</li><li>Network Analyst extension</li><li>File geodatabases</li></ul></div><div class="skillgroup"><h4>Spatial analysis</h4><ul><li>Suitability / multi-criteria modelling</li><li>Raster algebra and zonal statistics</li><li>Terrain analysis (slope, aspect, hillshade, contours)</li><li>Network service areas</li><li>Buffer, intersect, spatial join, summarise within</li><li>Kernel density</li></ul></div><div class="skillgroup"><h4>Data management and QA</h4><ul><li>Joins and relates on keys (GEOID, MUKEY, COMID)</li><li>XY data to points; relationship classes</li><li>Field calculation with Python expressions</li><li>ISO/IEC 17025 QA/QC and data validation (lab)</li><li>Excel data checking and record keeping</li></ul></div><div class="skillgroup"><h4>Cartography</h4><ul><li>Print layouts with insets, legends and scale bars</li><li>Graduated and bivariate symbology</li><li>Clear source attribution</li></ul></div><div class="skillgroup"><h4>Other tools</h4><ul><li>R (data analysis)</li><li>Microsoft Excel</li><li>LC-MS/MS, GC-MS, ICP-OES, AAS (environmental lab)</li></ul></div></div>
+  </div>
+</section>
+
+<section id="education" class="section">
+  <div class="wrap">
+    <h2>Certificate and education</h2>
+    <div class="edu">
+      <div class="educard"><p class="eyebrow">Certificate · Sep 2025</p><h4>Geographic Information Systems (GIS) Specialisation</h4><p>University of California, Davis, via Coursera. Coursework covering GIS fundamentals, data formats and quality, geospatial and environmental analysis, and applied projects in ArcGIS Pro.</p></div>
+      <div class="educard"><p class="eyebrow">Degree · Dec 2025</p><h4>BSc, Environmental Science</h4><p>Simon Fraser University, Burnaby, BC</p></div>
+      <div class="educard"><p class="eyebrow">Experience</p><h4>Laboratory Assistant, Qualityplus Lab</h4><p>Nairobi, Jan–Sep 2026 · instrumental analysis, ISO/IEC 17025 QA/QC, data validation</p><h4>Research Assistant, SFU</h4><p>Sep–Dec 2025 · eelgrass and sediment blue-carbon samples, Excel QA</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p>I am looking for entry-level GIS technician and GIS analyst roles in Metro Vancouver or the Greater Toronto Area, and am happy to discuss any of these projects in detail.</p>
+    <div class="contact-links">
+      <a class="btn primary" href="mailto:ahmedsamatar0@gmail.com">ahmedsamatar0@gmail.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/samatar-ahmed-67ba992a5" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="Samatar_Ahmed_GIS_Portfolio.pdf">PDF portfolio</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Samatar Ahmed. Maps made in ArcGIS Pro as UC Davis GIS Specialisation coursework. Maps are exported from Samatar's ArcGIS Pro projects; the habitat suitability and air quality maps were redrawn from the project data for web display. Basemaps © Esri and contributors.</p>
+</footer>
+
+<div class="lightbox" id="lightbox" hidden>
+  <button class="close" aria-label="Close">×</button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
